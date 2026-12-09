@@ -9,6 +9,16 @@
   "schemaVersion": 41,
   "version": 1,
   "refresh": "15s",
+  "timepicker": {
+    "refresh_intervals": [
+      "5s",
+      "15s",
+      "30s",
+      "1m",
+      "5m",
+      "15m"
+    ]
+  },
   "time": {
     "from": "now-15m",
     "to": "now"
@@ -240,7 +250,9 @@
             "lineWidth": 2,
             "fillOpacity": 12,
             "spanNulls": false
-          }
+          },
+          "min": 0,
+          "max": 1
         },
         "overrides": []
       },
